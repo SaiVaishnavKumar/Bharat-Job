@@ -1,5 +1,5 @@
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Sun, LogOut, Menu, X, Github } from 'lucide-react';
+import { Sun, LogOut, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 
@@ -68,7 +68,7 @@ export default function Navbar() {
             className="text-zinc-500 hover:text-white transition-colors hidden sm:block"
             aria-label="GitHub Profile"
           >
-            <Github size={18} />
+            <span className="text-sm font-medium">GitHub</span>
           </a>
           {user ? (
             <div className="flex items-center gap-3">
